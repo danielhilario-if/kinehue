@@ -10,8 +10,27 @@
     "license_url": "https://creativecommons.org/licenses/by/4.0/",
     "source_url": "https://doi.org/10.5281/zenodo.10278796",
     "areas": [
-      {"name": "Pé", "roi": [0, 0, 320, 240], "h_min": 95, "h_max": 125, "s_min": 90, "s_max": 255,
-       "v_min": 90, "v_max": 255, "radius": 4, "color": "#ff0000", "min_area": 8, "style": "fill", "thickness": 2, "single": false}
+      {
+        "name": "Pé",
+        "roi": [
+          0,
+          0,
+          320,
+          240
+        ],
+        "h_min": 95,
+        "h_max": 125,
+        "s_min": 90,
+        "s_max": 255,
+        "v_min": 90,
+        "v_max": 255,
+        "radius": 4,
+        "color": "#ff0000",
+        "min_area": 8,
+        "style": "fill",
+        "thickness": 2,
+        "single": false
+      }
     ]
   },
   {
@@ -25,10 +44,103 @@
     "license_url": "https://creativecommons.org/licenses/by/4.0/",
     "source_url": "",
     "areas": [
-      {"name": "Antebraço", "roi": [1180, 340, 120, 120], "h_min": 100, "h_max": 122, "s_min": 120, "s_max": 255,
-       "v_min": 120, "v_max": 255, "radius": 13, "color": "#ff0000", "min_area": 5, "style": "fill", "thickness": 3, "single": true},
-      {"name": "Punho e mão", "roi": [1360, 190, 240, 490], "h_min": 100, "h_max": 122, "s_min": 120, "s_max": 255,
-       "v_min": 120, "v_max": 255, "radius": 13, "color": "#ffff00", "min_area": 5, "style": "fill", "thickness": 3, "single": false}
+      {
+        "name": "Antebraço",
+        "roi": [
+          1180,
+          340,
+          120,
+          120
+        ],
+        "h_min": 100,
+        "h_max": 122,
+        "s_min": 120,
+        "s_max": 255,
+        "v_min": 120,
+        "v_max": 255,
+        "radius": 13,
+        "color": "#ff0000",
+        "min_area": 5,
+        "style": "fill",
+        "thickness": 3,
+        "single": true
+      },
+      {
+        "name": "Punho e mão",
+        "roi": [
+          1360,
+          190,
+          240,
+          490
+        ],
+        "h_min": 100,
+        "h_max": 122,
+        "s_min": 120,
+        "s_max": 255,
+        "v_min": 120,
+        "v_max": 255,
+        "radius": 13,
+        "color": "#ffff00",
+        "min_area": 5,
+        "style": "fill",
+        "thickness": 3,
+        "single": false
+      }
+    ]
+  },
+  {
+    "id": "demo-desenho",
+    "file": "demo_desenho.mp4",
+    "thumb": "demo_desenho.jpg",
+    "start_frame": 0,
+    "project": "Exemplo: punho com órtese (animação simples)",
+    "credit": "KineHue. Animação gerada por computador, sem participantes.",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "source_url": "",
+    "areas": [
+      {
+        "name": "Antebraço",
+        "roi": [
+          250,
+          470,
+          230,
+          260
+        ],
+        "h_min": 100,
+        "h_max": 122,
+        "s_min": 120,
+        "s_max": 255,
+        "v_min": 120,
+        "v_max": 255,
+        "radius": 13,
+        "color": "#ff0000",
+        "min_area": 5,
+        "style": "fill",
+        "thickness": 3,
+        "single": true
+      },
+      {
+        "name": "Punho e mão",
+        "roi": [
+          930,
+          360,
+          410,
+          480
+        ],
+        "h_min": 100,
+        "h_max": 122,
+        "s_min": 120,
+        "s_max": 255,
+        "v_min": 120,
+        "v_max": 255,
+        "radius": 13,
+        "color": "#ffff00",
+        "min_area": 5,
+        "style": "fill",
+        "thickness": 3,
+        "single": false
+      }
     ]
   }
 ]
