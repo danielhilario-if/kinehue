@@ -59,7 +59,7 @@ const es: Dict = {
   "zoom.fit": "Ajustar a la pantalla (0)",
   "zoom.hand": "Mano: arrastre para mover el video ampliado (o use el botón central del ratón)",
   "nav.angles": "Ángulos",
-  "page.angles": "Mida el ángulo entre tres marcadores en un video ya procesado, cuadro a cuadro.",
+  "page.angles": "Mida ángulos entre marcadores (3 puntos, 2 rectas o un segmento) en un video ya procesado, cuadro a cuadro.",
   "ang.job": "Procesamiento",
   "ang.noJobs": "Ningún procesamiento terminado",
   "ang.noJobsHint": "Procese un video primero. Después vuelva aquí para medir los ángulos.",

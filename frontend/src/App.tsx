@@ -15,7 +15,7 @@ import ExamplesPage from "./components/ExamplesPage";
 import ProfilePage from "./components/ProfilePage";
 import ProjectTitle from "./components/ProjectTitle";
 import ResetPage from "./components/ResetPage";
-import Sidebar from "./components/Sidebar";
+import Sidebar, { PAGE_ICONS } from "./components/Sidebar";
 import UploadPage from "./components/UploadPage";
 import VideosPage from "./components/VideosPage";
 
@@ -81,6 +81,7 @@ export default function App() {
     sobre: [t("nav.about"), t("page.about")], perfil: [t("nav.profile"), t("page.profile")],
   };
   const heading = section === "videos" && id ? undefined : headings[section];
+  const HeadIcon = PAGE_ICONS[section];
   const title = video
     ? <ProjectTitle video={video} onRenamed={(v) => setVideos((vs) => vs.map((x) => (x.id === v.id ? v : x)))} />
     : null;
@@ -106,7 +107,7 @@ export default function App() {
         <div className="content">
           {heading && (
             <div className="page-head">
-              <h1>{heading[0]}</h1>
+              <h1>{HeadIcon && <span className="page-icon"><HeadIcon size={24} strokeWidth={1.9} aria-hidden /></span>}{heading[0]}</h1>
               <p>{heading[1]}</p>
             </div>
           )}

@@ -1,10 +1,10 @@
 import { LogoMark, Wordmark } from "./Logo";
-import { Activity, CircleHelp, DraftingCompass, Clapperboard, FolderPlus, Folders, Info, type LucideIcon } from "lucide-react";
+import { Activity, CircleHelp, DraftingCompass, Clapperboard, FolderPlus, Folders, Info, UserRound, type LucideIcon } from "lucide-react";
 import { useI18n, type TKey } from "../i18n";
 import Clock from "./Clock";
 
 // Ícones: Lucide (lucide.dev, licença ISC)
-const ITEMS: { key: string; label: TKey; icon: LucideIcon }[] = [
+export const ITEMS: { key: string; label: TKey; icon: LucideIcon }[] = [
   { key: "upload", label: "nav.upload", icon: FolderPlus },
   { key: "videos", label: "nav.videos", icon: Folders },
   { key: "processamentos", label: "nav.jobs", icon: Activity },
@@ -13,6 +13,12 @@ const ITEMS: { key: string; label: TKey; icon: LucideIcon }[] = [
   { key: "ajuda", label: "nav.help", icon: CircleHelp },
   { key: "sobre", label: "nav.about", icon: Info },
 ];
+
+/** Ícone de cada página (o mesmo do menu lateral), usado também no título da página. */
+export const PAGE_ICONS: Record<string, LucideIcon> = {
+  ...Object.fromEntries(ITEMS.map((it) => [it.key, it.icon])),
+  perfil: UserRound,
+};
 
 export default function Sidebar({ active, onNavigate, running, collapsed }: {
   active: string; onNavigate: (k: string) => void; running: number; collapsed: boolean;

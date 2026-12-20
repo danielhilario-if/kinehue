@@ -58,7 +58,7 @@ const pt = {
   "zoom.fit": "Ajustar à tela (0)",
   "zoom.hand": "Mão: arraste para mover o vídeo ampliado (ou use o botão do meio do mouse)",
   "nav.angles": "Ângulos",
-  "page.angles": "Meça o ângulo entre três marcadores em um vídeo já processado, quadro a quadro.",
+  "page.angles": "Meça ângulos entre marcadores (3 pontos, 2 retas ou um segmento) em um vídeo já processado, quadro a quadro.",
   "ang.job": "Processamento",
   "ang.noJobs": "Nenhum processamento concluído",
   "ang.noJobsHint": "Processe um vídeo primeiro. Depois volte aqui para medir os ângulos.",

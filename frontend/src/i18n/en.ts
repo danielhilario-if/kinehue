@@ -59,7 +59,7 @@ const en: Dict = {
   "zoom.fit": "Fit to screen (0)",
   "zoom.hand": "Hand: drag to move the zoomed video (or use the middle mouse button)",
   "nav.angles": "Angles",
-  "page.angles": "Measure the angle between three markers in a processed video, frame by frame.",
+  "page.angles": "Measure angles between markers (3 points, 2 lines or a segment) in a processed video, frame by frame.",
   "ang.job": "Processing job",
   "ang.noJobs": "No finished processing jobs",
   "ang.noJobsHint": "Process a video first, then come back here to measure the angles.",
