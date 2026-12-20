@@ -1,0 +1,11 @@
+# Versões testadas do KineHue 0.5.0 (Python 3.12 ou mais recente).
+# Uso, na pasta do repositório:   pip install -r requirements.txt
+# Instala as dependências nestas versões e o próprio KineHue (comando `kinehue`).
+opencv-python-headless==5.1.0.95
+numpy==2.5.5
+Django==6.1.4
+djangorestframework==3.18.3
+whitenoise==6.12.0
+waitress==3.0.2
+imageio-ffmpeg==0.8.2
+.

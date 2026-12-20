@@ -1,0 +1,9 @@
+**/node_modules
+**/__pycache__
+**/*.egg-info
+backend/webui
+backend/data
+data
+.env
+build
+dist

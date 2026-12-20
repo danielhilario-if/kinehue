@@ -1,0 +1,36 @@
+from django.urls import path
+
+from . import account_views, angle_views, auth_views, views
+
+urlpatterns = [
+    path("auth/me/", auth_views.me),
+    path("auth/register/", auth_views.register),
+    path("auth/login/", auth_views.login_view),
+    path("auth/logout/", auth_views.logout_view),
+    path("auth/profile/", account_views.profile),
+    path("auth/avatar/", account_views.avatar),
+    path("auth/password/", account_views.change_password),
+    path("auth/password-reset/", account_views.password_reset),
+    path("auth/password-reset/confirm/", account_views.password_reset_confirm),
+    path("videos/", views.videos),
+    path("videos/<uuid:pk>/", views.video_detail),
+    path("videos/<uuid:pk>/frames/<int:index>.jpg", views.video_frame),
+    path("videos/<uuid:pk>/preview/", views.video_preview),
+    path("videos/<uuid:pk>/file/", views.video_file),
+    path("videos/<uuid:pk>/calibrate/", views.video_calibrate),
+    path("videos/<uuid:pk>/playback.mp4", views.video_playback),
+    path("examples/", views.examples),
+    path("examples/<slug:pk>/thumb.jpg", views.example_thumb),
+    path("examples/<slug:pk>/video.mp4", views.example_video),
+    path("examples/<slug:pk>/open/", views.example_open),
+    path("jobs/", views.jobs),
+    path("jobs/<uuid:pk>/", views.job_detail),
+    path("jobs/<uuid:pk>/cancel/", views.job_cancel),
+    path("jobs/<uuid:pk>/download/<str:kind>/", views.job_download),
+    path("jobs/<uuid:pk>/play/", views.job_play),
+    path("jobs/<uuid:pk>/detections/", angle_views.detections),
+    path("jobs/<uuid:pk>/angles/", angle_views.angles),
+    path("jobs/<uuid:pk>/angles/<slug:slug>/", angle_views.angle_detail),
+    path("jobs/<uuid:pk>/angles/<slug:slug>/render/", angle_views.angle_render),
+    path("jobs/<uuid:pk>/angles/<slug:slug>/download/<str:kind>/", angle_views.angle_download),
+]

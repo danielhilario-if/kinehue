@@ -1,0 +1,34 @@
+[
+  {
+    "id": "pe-marcadores-azuis",
+    "file": "pe_marcadores_azuis.mp4",
+    "thumb": "pe_marcadores_azuis.jpg",
+    "start_frame": 60,
+    "project": "Exemplo: pé com 4 marcadores azuis",
+    "credit": "Rodriguez-Quiñonez JC, Trujillo-Hernández G, Flores-Fuentes W. MLA and MJA Anthropometric angular measurements on the foot. Zenodo, 2023 (Subject 3).",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "source_url": "https://doi.org/10.5281/zenodo.10278796",
+    "areas": [
+      {"name": "Pé", "roi": [0, 0, 320, 240], "h_min": 95, "h_max": 125, "s_min": 90, "s_max": 255,
+       "v_min": 90, "v_max": 255, "radius": 4, "color": "#ff0000", "min_area": 8, "style": "fill", "thickness": 2, "single": false}
+    ]
+  },
+  {
+    "id": "demo-sintetico",
+    "file": "demo_sintetico.mp4",
+    "thumb": "demo_sintetico.jpg",
+    "start_frame": 0,
+    "project": "Exemplo: punho com órtese (vídeo sintético)",
+    "credit": "KineHue. Vídeo gerado por computador, sem participantes.",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "source_url": "",
+    "areas": [
+      {"name": "Antebraço", "roi": [250, 470, 230, 260], "h_min": 100, "h_max": 122, "s_min": 120, "s_max": 255,
+       "v_min": 120, "v_max": 255, "radius": 13, "color": "#ff0000", "min_area": 5, "style": "fill", "thickness": 3, "single": true},
+      {"name": "Punho e mão", "roi": [930, 360, 410, 480], "h_min": 100, "h_max": 122, "s_min": 120, "s_max": 255,
+       "v_min": 120, "v_max": 255, "radius": 13, "color": "#ffff00", "min_area": 5, "style": "fill", "thickness": 3, "single": false}
+    ]
+  }
+]

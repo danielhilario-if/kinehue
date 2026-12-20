@@ -1,0 +1,23 @@
+services:
+  kinehue:
+    build: .
+    image: kinehue:0.5.1
+    ports:
+      - "127.0.0.1:${KINEHUE_PORT:-8765}:8000"   # só neste computador: abra http://127.0.0.1:8765
+    environment:
+      DJANGO_ALLOWED_HOSTS: "localhost,127.0.0.1"
+      # Threads do ffmpeg (menos threads = menos memória; com 2, um vídeo 4K usa cerca de 300 MB no ffmpeg)
+      KINEHUE_FFMPEG_THREADS: "${KINEHUE_FFMPEG_THREADS:-2}"
+      # "Esqueci minha senha" por e-mail (opcional). Sem KINEHUE_EMAIL_HOST, o link aparece em `docker compose logs`.
+      # Ex. Gmail: host smtp.gmail.com, porta 587, usuário = seu e-mail, senha = senha de app do Google.
+      # Coloque os valores num arquivo .env ao lado deste (não suba esse arquivo para o GitHub).
+      KINEHUE_EMAIL_HOST: "${KINEHUE_EMAIL_HOST:-}"
+      KINEHUE_EMAIL_PORT: "${KINEHUE_EMAIL_PORT:-587}"
+      KINEHUE_EMAIL_USER: "${KINEHUE_EMAIL_USER:-}"
+      KINEHUE_EMAIL_PASSWORD: "${KINEHUE_EMAIL_PASSWORD:-}"
+      KINEHUE_EMAIL_FROM: "${KINEHUE_EMAIL_FROM:-}"
+    volumes:
+      # Dados fora do iCloud/Dropbox: a sincronização trava arquivos grandes enquanto são gravados.
+      # Para outro local: KINEHUE_DATA=/caminho docker compose up
+      - ${KINEHUE_DATA:-~/KineHue-data}:/data
+    restart: unless-stopped

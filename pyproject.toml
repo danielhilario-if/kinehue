@@ -1,0 +1,58 @@
+# Pacote completo do KineHue: núcleo (core/kinehue) + servidor Django (backend -> kinehue/_server)
+# + interface já compilada (backend/webui). Instalar:  pip install .   ou   pip install git+<url do repositório>
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "kinehue"
+dynamic = ["version"]
+description = "Detecção HSV de marcadores coloridos em vídeos de movimento, recoloração para rastreamento 2D e medida de ângulos, com interface local no navegador."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Daniel Hilário da Silva" }]
+keywords = ["biomechanics", "motion analysis", "colored markers", "HSV", "kinematics", "video", "rehabilitation"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Framework :: Django",
+  "Intended Audience :: Science/Research",
+  "Topic :: Scientific/Engineering :: Medical Science Apps.",
+  "Topic :: Multimedia :: Video",
+  "Operating System :: OS Independent",
+]
+dependencies = [
+  "opencv-python-headless>=4.8",
+  "numpy>=1.24",
+  "Django>=5.1,<7",
+  "djangorestframework>=3.15",
+  "whitenoise>=6.6",
+  "waitress>=3.0",
+  "imageio-ffmpeg>=0.5",
+]
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+
+[project.scripts]
+kinehue = "kinehue.cli:main"
+
+[tool.setuptools]
+package-dir = { "kinehue" = "core/kinehue", "kinehue._server" = "backend" }
+packages = [
+  "kinehue",
+  "kinehue._server",
+  "kinehue._server.config",
+  "kinehue._server.videos",
+  "kinehue._server.videos.migrations",
+  "kinehue._server.videos.management",
+  "kinehue._server.videos.management.commands",
+]
+include-package-data = false
+
+[tool.setuptools.package-data]
+"kinehue._server" = ["manage.py", "examples/*", "webui/*", "webui/**/*"]
+
+[tool.setuptools.dynamic]
+version = { attr = "kinehue.__version__" }
