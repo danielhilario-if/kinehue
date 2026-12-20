@@ -251,6 +251,8 @@ const es: Dict = {
   "about.version": "Versión {v}",
   "about.developedBy": "Desarrollado por",
   "about.origin": "Creada en la tesis doctoral sobre la cuantificación de la rigidez de muñeca en la enfermedad de Parkinson con una órtesis activa (UFU/NIATS). En la tesis, la herramienta encontró los marcadores azules sobre la apófisis estiloides del cúbito y dibujó marcadores rojos para medir el ángulo de la muñeca en Kinovea.",
+  "about.collaborators": "Colaboradores",
+  "about.collabAffil": "Programa de Posgrado en Ingeniería Biomédica (PPGEB), Facultad de Ingeniería Eléctrica, Universidad Federal de Uberlândia (UFU), Brasil",
   "about.how": "Cómo funciona",
   "about.howText": "En cada cuadro, cada área se convierte a HSV, se filtra por el rango de color elegido y por un filtro de mediana 5×5. Los contornos por encima del área mínima se vuelven marcadores; el centro de cada uno se calcula por los momentos de la imagen y se guarda en el CSV con precisión subpíxel. El video final se genera con ffmpeg (H.264), manteniendo el audio y la tasa de cuadros del original.",
   "about.stack": "Tecnologías",

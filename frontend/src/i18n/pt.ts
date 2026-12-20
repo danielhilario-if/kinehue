@@ -250,6 +250,8 @@ const pt = {
   "about.version": "Versão {v}",
   "about.developedBy": "Desenvolvido por",
   "about.origin": "Criado na tese de doutorado sobre a quantificação da rigidez de punho na doença de Parkinson com uma órtese ativa (UFU/NIATS). Na tese, a ferramenta identificou os marcadores azuis sobre o processo estiloide da ulna e desenhou marcadores vermelhos para a medida do ângulo do punho no Kinovea.",
+  "about.collaborators": "Colaboradores",
+  "about.collabAffil": "Programa de Pós-Graduação em Engenharia Biomédica (PPGEB), Faculdade de Engenharia Elétrica, Universidade Federal de Uberlândia (UFU)",
   "about.how": "Como funciona",
   "about.howText": "Em cada quadro, cada área é convertida para HSV, filtrada pela faixa de cor escolhida e por um filtro de mediana 5×5. Os contornos acima da área mínima viram marcadores; o centro de cada um é calculado pelos momentos da imagem e salvo no CSV com precisão de subpixel. O vídeo final é gerado com ffmpeg (H.264), mantendo o áudio e a taxa de quadros do original.",
   "about.stack": "Tecnologias",

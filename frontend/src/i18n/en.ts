@@ -251,6 +251,8 @@ const en: Dict = {
   "about.version": "Version {v}",
   "about.developedBy": "Developed by",
   "about.origin": "Created in the doctoral thesis on quantifying wrist rigidity in Parkinson's disease with an active orthosis (UFU/NIATS). In the thesis, the tool found the blue markers over the ulnar styloid process and drew red markers for measuring the wrist angle in Kinovea.",
+  "about.collaborators": "Collaborators",
+  "about.collabAffil": "Graduate Program in Biomedical Engineering (PPGEB), Faculty of Electrical Engineering, Federal University of Uberlândia (UFU), Brazil",
   "about.how": "How it works",
   "about.howText": "In each frame, every area is converted to HSV, thresholded by the chosen color range and cleaned with a 5×5 median filter. Contours above the minimum area become markers; each center comes from image moments and is saved to the CSV with subpixel precision. The final video is encoded with ffmpeg (H.264), keeping the original audio and frame rate.",
   "about.stack": "Technologies",

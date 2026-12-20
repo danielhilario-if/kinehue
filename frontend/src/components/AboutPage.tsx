@@ -4,6 +4,13 @@ import { useI18n } from "../i18n";
 // Versão: volta a aparecer aqui quando a versão final for definida (Daniel decide o número).
 export const VERSION = "0.5.1";
 
+const COLLABORATORS = [
+  "Caio Tonus Ribeiro",
+  "Caroline Araújo Marquez Valentini de Queiroz",
+  "Eduardo de Moura Neto",
+  "Júlia Tannús de Souza",
+];
+
 export default function AboutPage() {
   const { t } = useI18n();
   return (
@@ -24,6 +31,11 @@ export default function AboutPage() {
           <a href="mailto:daniel.hilario@ifgoiano.edu.br">daniel.hilario@ifgoiano.edu.br</a>
         </div>
         <p>{t("about.origin")}</p>
+        <h4>{t("about.collaborators")}</h4>
+        <ul className="collaborators">
+          {COLLABORATORS.map((n) => <li key={n}>{n}</li>)}
+        </ul>
+        <span className="muted">{t("about.collabAffil")}</span>
       </section>
 
       <section className="panel">

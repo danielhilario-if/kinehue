@@ -249,6 +249,9 @@ img.avatar { object-fit: cover; padding: 0; }
 .symbol.on { border-color: var(--accent); box-shadow: 0 0 0 2px var(--accent-soft); }
 .about .lead { font-size: 16px; line-height: 1.6; margin: 0 0 16px; }
 .about p { line-height: 1.6; }
+.about h4 { margin: 14px 0 6px; }
+.collaborators { margin: 0 0 4px; padding-left: 20px; line-height: 1.7; }
+.collaborators + .muted { font-size: 13px; }
 .big-dot { width: 40px; height: 40px; box-shadow: 0 0 0 8px var(--accent-soft); }
 .credit { display: flex; flex-direction: column; gap: 2px; margin-bottom: 6px; }
 .credit strong { font-size: 16px; }

@@ -8,4 +8,4 @@ __all__ = [
     "Area", "Session", "COLOR_NAMES", "detect_centers", "hsv_mask", "draw_marker",
     "preview_area", "calibrate", "sample_crops", "CalibrationResult", "VideoInfo", "probe", "read_frame", "process_video", "ProcessResult",
 ]
-__version__ = "0.5.5"
+__version__ = "0.5.6"
