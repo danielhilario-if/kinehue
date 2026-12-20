@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "kinehue"
-version = "0.5.7"
+version = "0.5.8"
 description = "Detecção HSV de marcadores coloridos em vídeo e recoloração para rastreamento 2D (ex.: Kinovea)"
 readme = "README.md"
 requires-python = ">=3.10"

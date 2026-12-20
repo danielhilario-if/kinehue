@@ -4,9 +4,9 @@ import { useI18n } from "../i18n";
 // Versão: volta a aparecer aqui quando a versão final for definida (Daniel decide o número).
 export const VERSION = "0.5.1";
 
-const COLLABORATORS: { name: string; ifgoiano?: string }[] = [
-  { name: "Caio Tonus Ribeiro" },
-  { name: "Júlia Tannús de Souza" },
+const COLLABORATORS: { name: string; ppgeb?: boolean; ifgoiano?: string }[] = [
+  { name: "Caio Tonus Ribeiro", ppgeb: true },
+  { name: "Júlia Tannús de Souza", ppgeb: true },
   { name: "Leandro Rodrigues da Silva Souza", ifgoiano: "Rio Verde" },
 ];
 
@@ -35,7 +35,7 @@ export default function AboutPage() {
           {COLLABORATORS.map((c) => (
             <div key={c.name} className="credit">
               <strong>{c.name}</strong>
-              <span className="muted">{t("about.collabAffil")}</span>
+              {c.ppgeb && <span className="muted">{t("about.collabAffil")}</span>}
               {c.ifgoiano && <span className="muted">Instituto Federal Goiano (IF Goiano), Campus {c.ifgoiano}</span>}
             </div>
           ))}
