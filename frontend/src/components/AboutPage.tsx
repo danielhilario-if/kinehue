@@ -4,11 +4,10 @@ import { useI18n } from "../i18n";
 // Versão: volta a aparecer aqui quando a versão final for definida (Daniel decide o número).
 export const VERSION = "0.5.1";
 
-const COLLABORATORS = [
-  "Caio Tonus Ribeiro",
-  "Caroline Araújo Marquez Valentini de Queiroz",
-  "Eduardo de Moura Neto",
-  "Júlia Tannús de Souza",
+const COLLABORATORS: { name: string; ifgoiano?: string }[] = [
+  { name: "Caio Tonus Ribeiro" },
+  { name: "Júlia Tannús de Souza" },
+  { name: "Leandro Rodrigues da Silva Souza", ifgoiano: "Rio Verde" },
 ];
 
 export default function AboutPage() {
@@ -32,10 +31,15 @@ export default function AboutPage() {
         </div>
         <p>{t("about.origin")}</p>
         <h4>{t("about.collaborators")}</h4>
-        <ul className="collaborators">
-          {COLLABORATORS.map((n) => <li key={n}>{n}</li>)}
-        </ul>
-        <span className="muted">{t("about.collabAffil")}</span>
+        <div className="collaborators">
+          {COLLABORATORS.map((c) => (
+            <div key={c.name} className="credit">
+              <strong>{c.name}</strong>
+              <span className="muted">{t("about.collabAffil")}</span>
+              {c.ifgoiano && <span className="muted">Instituto Federal Goiano (IF Goiano), Campus {c.ifgoiano}</span>}
+            </div>
+          ))}
+        </div>
       </section>
 
       <section className="panel">
