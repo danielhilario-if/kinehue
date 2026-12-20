@@ -198,7 +198,7 @@ const es: Dict = {
   "ex.pe-marcadores-azuis.desc": "Vista medial del pie durante la marcha, con marcadores en la articulación interfalángica, el sesamoideo, la tuberosidad del navicular y el calcáneo. 320×240, 60 fps.",
   "ex.pe-marcadores-azuis.project": "Ejemplo: pie con 4 marcadores azules",
   "ex.demo-sintetico.title": "Muñeca con órtesis (video sintético)",
-  "ex.demo-sintetico.desc": "Antebrazo y mano con marcadores azules en una escena generada por computadora, sin participantes; el movimiento de la muñeca sigue una trayectoria real. Dos áreas: antebrazo y muñeca/mano. 5 s, 1920×1080, 60 fps.",
+  "ex.demo-sintetico.desc": "Antebrazo y mano con marcadores azules en una escena sintética, sin participantes; el movimiento de la muñeca sigue una trayectoria real. Dos áreas: antebrazo y muñeca/mano. 5 s, 1920×1080, 60 fps.",
   "ex.demo-sintetico.project": "Ejemplo: muñeca con órtesis (sintético)",
   "ex.demo-desenho.title": "Muñeca con órtesis (animación simple)",
   "ex.demo-desenho.desc": "Antebrazo y mano con marcadores azules en una animación simple generada por computadora, sin participantes. Dos áreas: antebrazo y muñeca/mano. 3 s, 1920×1080, 60 fps.",

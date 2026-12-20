@@ -134,7 +134,7 @@ Tudo roda no seu computador. Vídeos, resultados e o banco ficam na pasta de dad
 
 ## Créditos dos dados de exemplo
 
-`backend/examples/pe_marcadores_azuis.mp4`: Subject 3 de Rodriguez-Quiñonez JC, Trujillo-Hernández G, Flores-Fuentes W. *MLA and MJA Anthropometric angular measurements on the foot*. Zenodo, 2023. https://doi.org/10.5281/zenodo.10278796 (CC BY 4.0, sem alterações). `demo_desenho.mp4` é uma animação simples gerada por computador, sem participantes. `demo_sintetico.mp4` é uma cena gerada por computador (imagem de IA), sem participantes; o ângulo do punho segue uma trajetória real (só coordenadas).
+`backend/examples/pe_marcadores_azuis.mp4`: Subject 3 de Rodriguez-Quiñonez JC, Trujillo-Hernández G, Flores-Fuentes W. *MLA and MJA Anthropometric angular measurements on the foot*. Zenodo, 2023. https://doi.org/10.5281/zenodo.10278796 (CC BY 4.0, sem alterações). `demo_desenho.mp4` é uma animação simples gerada por computador, sem participantes. `demo_sintetico.mp4` é uma cena sintética, sem participantes; o ângulo do punho segue uma trajetória real (só coordenadas).
 
 ## Licença
 

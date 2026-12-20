@@ -197,7 +197,7 @@ const pt = {
   "ex.pe-marcadores-azuis.desc": "Vista medial do pé durante a marcha, com marcadores na articulação interfalângica, no sesamoide, na tuberosidade do navicular e no calcâneo. 320×240, 60 fps.",
   "ex.pe-marcadores-azuis.project": "Exemplo: pé com 4 marcadores azuis",
   "ex.demo-sintetico.title": "Punho com órtese (vídeo sintético)",
-  "ex.demo-sintetico.desc": "Antebraço e mão com marcadores azuis em cena gerada por computador, sem participantes; o movimento do punho segue uma trajetória real. Duas áreas: antebraço e punho/mão. 5 s, 1920×1080, 60 fps.",
+  "ex.demo-sintetico.desc": "Antebraço e mão com marcadores azuis em cena sintética, sem participantes; o movimento do punho segue uma trajetória real. Duas áreas: antebraço e punho/mão. 5 s, 1920×1080, 60 fps.",
   "ex.demo-sintetico.project": "Exemplo: punho com órtese (sintético)",
   "ex.demo-desenho.title": "Punho com órtese (animação simples)",
   "ex.demo-desenho.desc": "Antebraço e mão com marcadores azuis numa animação simples gerada por computador, sem participantes. Duas áreas: antebraço e punho/mão. 3 s, 1920×1080, 60 fps.",

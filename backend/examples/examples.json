@@ -39,7 +39,7 @@
     "thumb": "demo_sintetico.jpg",
     "start_frame": 0,
     "project": "Exemplo: punho com órtese (vídeo sintético)",
-    "credit": "KineHue. Cena gerada por computador (imagem de IA), sem participantes; o ângulo do punho segue uma trajetória real (só coordenadas).",
+    "credit": "KineHue. Cena sintética, sem participantes; o ângulo do punho segue uma trajetória real (só coordenadas).",
     "license": "CC BY 4.0",
     "license_url": "https://creativecommons.org/licenses/by/4.0/",
     "source_url": "",
