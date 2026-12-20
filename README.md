@@ -134,7 +134,7 @@ Everything runs locally. Videos, results and the database stay in the data folde
 
 ## Example data credits
 
-`backend/examples/pe_marcadores_azuis.mp4`: Subject 3 from Rodriguez-Quiñonez JC, Trujillo-Hernández G, Flores-Fuentes W. *MLA and MJA Anthropometric angular measurements on the foot*. Zenodo, 2023. https://doi.org/10.5281/zenodo.10278796 (CC BY 4.0, unmodified). `demo_sintetico.mp4` is computer-generated, with no participants.
+`backend/examples/pe_marcadores_azuis.mp4`: Subject 3 from Rodriguez-Quiñonez JC, Trujillo-Hernández G, Flores-Fuentes W. *MLA and MJA Anthropometric angular measurements on the foot*. Zenodo, 2023. https://doi.org/10.5281/zenodo.10278796 (CC BY 4.0, unmodified). `demo_sintetico.mp4` is a computer-generated scene (AI image), with no participants; the wrist angle follows a real trajectory (coordinates only).
 
 ## License
 

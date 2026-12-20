@@ -20,14 +20,14 @@
     "thumb": "demo_sintetico.jpg",
     "start_frame": 0,
     "project": "Exemplo: punho com órtese (vídeo sintético)",
-    "credit": "KineHue. Vídeo gerado por computador, sem participantes.",
+    "credit": "KineHue. Cena gerada por computador (imagem de IA), sem participantes; o ângulo do punho segue uma trajetória real (só coordenadas).",
     "license": "CC BY 4.0",
     "license_url": "https://creativecommons.org/licenses/by/4.0/",
     "source_url": "",
     "areas": [
-      {"name": "Antebraço", "roi": [250, 470, 230, 260], "h_min": 100, "h_max": 122, "s_min": 120, "s_max": 255,
+      {"name": "Antebraço", "roi": [1180, 340, 120, 120], "h_min": 100, "h_max": 122, "s_min": 120, "s_max": 255,
        "v_min": 120, "v_max": 255, "radius": 13, "color": "#ff0000", "min_area": 5, "style": "fill", "thickness": 3, "single": true},
-      {"name": "Punho e mão", "roi": [930, 360, 410, 480], "h_min": 100, "h_max": 122, "s_min": 120, "s_max": 255,
+      {"name": "Punho e mão", "roi": [1360, 190, 240, 490], "h_min": 100, "h_max": 122, "s_min": 120, "s_max": 255,
        "v_min": 120, "v_max": 255, "radius": 13, "color": "#ffff00", "min_area": 5, "style": "fill", "thickness": 3, "single": false}
     ]
   }

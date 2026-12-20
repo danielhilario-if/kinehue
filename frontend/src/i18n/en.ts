@@ -198,7 +198,7 @@ const en: Dict = {
   "ex.pe-marcadores-azuis.desc": "Medial view of the foot during gait, with markers on the interphalangeal joint, sesamoid, navicular tuberosity and calcaneus. 320×240, 60 fps.",
   "ex.pe-marcadores-azuis.project": "Example: foot with 4 blue markers",
   "ex.demo-sintetico.title": "Wrist with orthosis (synthetic video)",
-  "ex.demo-sintetico.desc": "Forearm and hand with blue markers, computer-generated, no participants. Two areas: forearm and wrist/hand. 1920×1080, 60 fps.",
+  "ex.demo-sintetico.desc": "Forearm and hand with blue markers in a computer-generated scene, no participants; the wrist motion follows a real trajectory. Two areas: forearm and wrist/hand. 5 s, 1920×1080, 60 fps.",
   "ex.demo-sintetico.project": "Example: wrist with orthosis (synthetic)",
   "page.upload": "Upload a video and name the project to mark the areas and process it.",
   "page.videos": "Your saved projects. Open one to adjust the areas or process it again.",
