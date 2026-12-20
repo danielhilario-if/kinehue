@@ -84,6 +84,8 @@ def test_audio_shorter_than_video_keeps_all_frames(tmp_path):
     assert not list(tmp_path.glob("*.video-only*"))
 
 
+@pytest.mark.skipif(not hasattr(__import__("signal"), "SIGKILL"),
+                    reason="a falta de memória que mata o ffmpeg (SIGKILL) é um caso do Docker/Linux; o Windows não tem SIGKILL")
 def test_out_of_memory_retries_in_economy_mode(synthetic_video, tmp_path, monkeypatch):
     """Simula o Docker matando o ffmpeg (código -9): o vídeo é refeito no modo econômico."""
     import signal
