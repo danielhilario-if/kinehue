@@ -472,12 +472,14 @@ class AngleTests(TestCase):
         r = self.client.get(f"/api/jobs/{jid}/angles/punho-direito/download/csv/")
         self.assertIn("proc_angulo_Punho direito.csv", r["Content-Disposition"])
         self.assertTrue(b"".join(r.streaming_content).startswith(b"frame,tempo_s,angulo_graus"))
+        r.close()
         r = self.client.post(f"/api/jobs/{jid}/angles/punho-direito/render/")
         self.assertEqual(r.status_code, 202)
         st = self.client.get(f"/api/jobs/{jid}/angles/punho-direito/").json()["render"]
         self.assertEqual(st["status"], "done", st)
         r = self.client.get(f"/api/jobs/{jid}/angles/punho-direito/download/video/")
         self.assertEqual(r.status_code, 200)
+        r.close()  # no Windows, arquivo aberto não pode ser apagado
         self.assertEqual(self.client.delete(f"/api/jobs/{jid}/angles/punho-direito/").status_code, 204)
         self.assertEqual(self.client.get(f"/api/jobs/{jid}/angles/").json(), [])
 
@@ -507,10 +509,13 @@ class AngleTests(TestCase):
         r = self.client.get(url + "_todos/download/csv/")
         self.assertEqual(r.status_code, 200)
         head = b"".join(r.streaming_content).decode().splitlines()[0]
+        r.close()
         self.assertEqual(head, "frame,tempo_s,Retas (graus),Segmento (graus)")
         self.assertEqual(self.client.post(url + "_todos/render/").status_code, 202)
         self.assertEqual(self.client.get(url + "_todos/").json()["render"]["status"], "done")
-        self.assertEqual(self.client.get(url + "_todos/download/video/").status_code, 200)
+        r = self.client.get(url + "_todos/download/video/")
+        self.assertEqual(r.status_code, 200)
+        r.close()  # no Windows, arquivo aberto não pode ser apagado
         # mudar um ângulo invalida o vídeo com todos juntos; excluir de verdade apaga os arquivos
         self.assertEqual(self.client.delete(url + "retas/").status_code, 204)
         self.assertEqual(self.client.get(url + "_todos/").json()["render"]["status"], "none")
