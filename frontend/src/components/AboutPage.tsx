@@ -1,4 +1,3 @@
-import { LogoMark, Wordmark } from "./Logo";
 import { useI18n } from "../i18n";
 
 // Versão: volta a aparecer aqui quando a versão final for definida (Daniel decide o número).
@@ -14,12 +13,6 @@ export default function AboutPage() {
   const { t } = useI18n();
   return (
     <div className="page about">
-      <section className="panel about-hero">
-        <LogoMark size={64} />
-        <div>
-          <h2><Wordmark /></h2>
-        </div>
-      </section>
       <p className="lead">{t("about.lead")}</p>
 
       <section className="panel">
